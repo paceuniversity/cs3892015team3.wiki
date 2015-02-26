@@ -39,9 +39,7 @@ It’s unique in that it combines the popular endless-runner style of games with
 
 <b>IX) What are the risks associated with the development of this app? Why wouldn’t it be delivered completely, on time, and on budget? Identify 4-6 relevant risks.
 
-One risk with this app is that it may be more complex to make than we have time for. Another risk could be that a similar app might be released before ours, but competition is not necessarily something to worry about.
-
-Possible complex features:
+One risk with this app is that it may be more complex to make than we have time for. Another risk could be that a similar app might be released before ours, but competition is not necessarily something to worry about. Further, possible complex features are as follows:
 
 - Random terrain generation
 - Polished, intriguing visuals and animations
