@@ -36,7 +36,7 @@ VIII) How is this app unique?
 
 It’s unique in that it combines the popular endless-runner style of games with the concept of addition and subtraction, making it entertaining and educational; a win-win!
 
-IX) What are the risks associated with the development of this app? Why wouldn’t it be delivered completely, on time, and on budget? Identify four to six risks that are relevant in your case.
+IX) What are the risks associated with the development of this app? Why wouldn’t it be delivered completely, on time, and on budget? Identify 4-6 risks that are relevant in your case.
 
 One risk with this app is that it may be more complex to make than we have time for. Another risk could be that a similar app might be released before ours, but competition is not necessarily something to worry about.
 
