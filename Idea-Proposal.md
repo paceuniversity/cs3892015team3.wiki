@@ -30,7 +30,7 @@ VII) What are the major features of the app?
 1) Endless-runner style gameplay (move forward, jump on platforms, and avoid crashing into obstacles) 
 2) Addition, subtraction, multiplication, and division are done in real time depending on item you collect
 3) Appealing visuals
-4) Captivating soundtrack and sound Effects
+4) Captivating soundtrack and sound effects
 
 VIII) How is this app unique?
 
