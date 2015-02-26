@@ -1,7 +1,6 @@
-The theme is:
-* Learning apps for small children (< 10 years old)
+Theme: Learning apps for small children (< 10 years old)
 
-I) What is the name of the app you want to develop?
+<b>I) What is the name of the app you want to develop?</br>
 
 Math Surfer.
 
@@ -11,7 +10,7 @@ Math Surfer is an endless-runner type of game that requires players to collect n
 
 III) What is your 140-character pitch for this app?
 
-
+"Are you tired of your impossible-to-read math notes, but you need a way to study for an upcoming exam? If so, then this app is for you!"
 
 IV) What is/are the problem(s) you want to solve?
 
@@ -19,7 +18,7 @@ Our assumption is that mathematics is tough to learn in a standard educational e
 
 V) Who are the users you are targeting?
 
-Our target audience is elementary school children, but this app could potentially be enticing for any casual gamer.
+Our target audience will be elementary school children, but this app could potentially be enticing for any casual gamer.
 
 VI) How will this app solve the tackled problem(s)? Please provide a vision statement.
 
