@@ -20,7 +20,7 @@ Our assumption is that mathematics is tough to learn in a standard educational e
 
 Our target audience will be elementary school children, but this app could potentially be enticing for any casual gamer.
 
-<b>VI) How will this app solve the tackled problem(s)? Please provide a vision statement.
+<b>VI) How will this app solve the tackled problem(s)? Provide a vision statement.
 
 We would like to spark interest in math by having kids learn through a fun game, which will hopefully improve addition skills, hand-eye coordination, and increase the efficiency at which players can calculate mathematical problems.
 
@@ -37,7 +37,7 @@ We would like to spark interest in math by having kids learn through a fun game,
 
 It’s unique in that it combines the popular endless-runner style of games with the concept of addition and subtraction, making it entertaining and educational; a win-win!
 
-<b>IX) What are the risks associated with the development of this app? Why wouldn’t it be delivered completely, on time, and on budget? Identify 4-6 risks that are relevant in your case.
+<b>IX) What are the risks associated with the development of this app? Why wouldn’t it be delivered completely, on time, and on budget? Identify 4-6 risks relevant in your case.
 
 One risk with this app is that it may be more complex to make than we have time for. Another risk could be that a similar app might be released before ours, but competition is not necessarily something to worry about.
 
