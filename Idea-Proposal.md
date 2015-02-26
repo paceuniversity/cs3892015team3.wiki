@@ -27,10 +27,10 @@ We would like to spark interest in math by having kids learn through a fun game,
 
 VII) What are the major features of the app?
 
-1) Endless-runner style gameplay (move forward, jump on platforms, and avoid crashing into obstacles) 
-2) Addition, subtraction, multiplication, and division are done in real time depending on item you collect
-3) Appealing visuals
-4) Captivating soundtrack and sound effects
+- Endless-runner style gameplay (move forward, jump on platforms, and avoid crashing into obstacles) .
+- Addition, subtraction, multiplication, and division are done in real time depending on item you collect
+- Appealing visuals
+- Captivating soundtrack and sound effects
 
 VIII) How is this app unique?
 
