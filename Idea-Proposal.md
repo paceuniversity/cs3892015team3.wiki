@@ -7,7 +7,7 @@ Math Surfer.
 
 II) What is the app you want to develop?
 
-Math Surfer is an endless-runner type of game that requires players to collect numbers to pass checkpoints. Each collected number adds to the player's current score. Each checkpoint has a target number the player must get to pass it. The challenges include obstacles and negative numbers that subtract from the score. There are two scores during the game: the Current Score and Total Score. At each checkpoint, the former gets reset to 0 and the Total Score keeps going up, acting as a counter. An example checkpoint goal would be "Get More Than 25 Points," and the player must collect numbers that add up to 25 or higher.
+Math Surfer is an endless-runner type of game that requires players to collect numbers to pass checkpoints. Each collected number adds to the player's current score. Each checkpoint has a target number the player must get to pass it. The challenges include obstacles and negative numbers that subtract from the score. There are two scores during the game: the Current Score and Total Score. At each checkpoint, the former gets reset to 0 and the Total Score keeps going up, acting as a counter. An example checkpoint goal would be "Get More Than 25 Points," and the player must collect numbers that result in 25 or higher.
 
 III) What is your 140-character pitch for this app?
 
@@ -27,8 +27,10 @@ We would like to spark interest in math by having kids learn through a fun game,
 
 VII) What are the major features of the app?
 
-- Endless-runner style gameplay (move forward, jump on platforms, and avoid crashing into obstacles) .
-- Addition, subtraction, multiplication, and division are done in real time depending on item you collect
+- Endless-runner style gameplay 
+(move forward, jump on platforms, and avoid crashing into obstacles)
+- Addition, subtraction, multiplication, and division are done in real time 
+(depending on item you collect)
 - Appealing visuals
 - Captivating soundtrack and sound effects
 
