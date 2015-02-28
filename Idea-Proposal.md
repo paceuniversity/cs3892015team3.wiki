@@ -1,4 +1,4 @@
-<u>Theme: Learning apps for small children (< 10 years old)
+<u>Theme</u>: Learning apps for small children (< 10 years old)
 
 <b>I) What is the name of the app you want to develop?</br>
 
