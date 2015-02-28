@@ -1,4 +1,4 @@
-Theme: Learning apps for small children (< 10 years old)
+<u>Theme: Learning apps for small children (< 10 years old)
 
 <b>I) What is the name of the app you want to develop?</br>
 
@@ -46,8 +46,8 @@ One risk is that the app may be more complex to make than we have time for. Anot
 
 <b>X) What similar apps exist on the market?
 
+- Thief
 - Flappy Bird
 - Flappy Golf
-- Thief
 - Subway Surfer
 - Flying Stupendo
