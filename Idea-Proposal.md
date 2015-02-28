@@ -29,7 +29,7 @@ We would like to spark interest in math by having kids learn through a fun game,
 - Appealing visuals
 - Captivating soundtrack and sound effects
 - Endless-runner style gameplay (move forward and avoid crashing into obstacles)
-- Addition, subtraction, and multiplication are done in real time (depends on item collected)
+- Addition, subtraction, and multiplication done in real time (depends on item collected)
 
 <b>VIII) How is this app unique?
 
