@@ -28,10 +28,8 @@ We would like to spark interest in math by having kids learn through a fun game,
 
 - Appealing visuals
 - Captivating soundtrack and sound effects
-- Endless-runner style gameplay 
-(move forward, jump on platforms, and avoid crashing into obstacles)
-- Addition, subtraction, and multiplication are done in real time 
-(depending on item you collect)
+- Endless-runner style gameplay (move forward and avoid crashing into obstacles)
+- Addition, subtraction, and multiplication are done in real time (depends on item collected)
 
 <b>VIII) How is this app unique?
 
@@ -41,10 +39,10 @@ It is unique in that it combines the popular endless-runner style of games with 
 
 One risk is that the app may be more complex to make than we have time for. Another risk could be that a similar app might be released before ours, but competition is not necessarily something to worry about. Furthermore, possible complex features are as follows:
 
+- Fair level creation
 - Random terrain generation
 - Polished, intriguing visuals and animations
-- "Power-ups" or unique character abilities
-- Fair level creation
+- Variety of "power-ups" that assist the player
 
 <b>X) What similar apps exist on the market?
 
