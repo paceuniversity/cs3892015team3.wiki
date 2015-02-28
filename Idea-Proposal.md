@@ -10,11 +10,11 @@ Math Surfer is an endless-runner type of game that requires players to collect n
 
 <b>III) What is your 140-character pitch for this app?
 
-"Are you tired of your impossible-to-read math notes, but you need a way to study for an upcoming exam? If so, then this app is for you!"
+"Sometimes, it is not about how much of something you possess, but how you get it in the first place; this app will show you why that is."
 
 <b>IV) What is/are the problem(s) you want to solve?
 
-Our assumption is that mathematics is tough to learn in a standard educational environment, like a classroom, which can often lead to boredom. We want to at least mitigate this issue.
+Our assumption is that mathematics is tough to learn in a standard educational environment, like a classroom, which can often lead to boredom. We hope to at least mitigate this issue.
 
 <b>V) Who are the users you are targeting?
 
@@ -26,20 +26,20 @@ We would like to spark interest in math by having kids learn through a fun game,
 
 <b>VII) What are the major features of the app?
 
-- Endless-runner style gameplay 
-(move forward, jump on platforms, and avoid crashing into obstacles)
-- Addition, subtraction, multiplication, and division are done in real time 
-(depending on item you collect)
 - Appealing visuals
 - Captivating soundtrack and sound effects
+- Endless-runner style gameplay 
+(move forward, jump on platforms, and avoid crashing into obstacles)
+- Addition, subtraction, and multiplication are done in real time 
+(depending on item you collect)
 
 <b>VIII) How is this app unique?
 
-It’s unique in that it combines the popular endless-runner style of games with the concept of addition and subtraction, making it entertaining and educational; a win-win!
+It is unique in that it combines the popular endless-runner style of games with the concept of addition and subtraction, making it entertaining and educational; a win-win!
 
 <b>IX) What are the risks associated with the development of this app? Why wouldn’t it be delivered completely, on time, and on budget? Identify 4-6 relevant risks.
 
-One risk with this app is that it may be more complex to make than we have time for. Another risk could be that a similar app might be released before ours, but competition is not necessarily something to worry about. Further, possible complex features are as follows:
+One risk is that the app may be more complex to make than we have time for. Another risk could be that a similar app might be released before ours, but competition is not necessarily something to worry about. Furthermore, possible complex features are as follows:
 
 - Random terrain generation
 - Polished, intriguing visuals and animations
