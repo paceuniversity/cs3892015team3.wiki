@@ -2,10 +2,10 @@
 <b>The Squad
 <table><tr><th>Image</th><th>Jobs</th><th>Emails</th></tr>
 <tr><td><img src="http://i57.tinypic.com/16gkitf.jpg" border="0" alt=""></a></td><td>TBD<br>TBD<br>TBD<br>TBD</td>
-<td><a href="mailto:nh13015n@pace.edu">Hayes</a><br>
-<a href="mailto:bm09148n@pace.edu">Michaely</a><br>
-<a href="mailto:al69083@pace.edu">Lawson</a><br>
-<a href="mailto:rz76275n@pace.edu">Zhao</a></td></tr></table>
+<td><a href="mailto:nh13015n@pace.edu">Nikko</a><br>
+<a href="mailto:bm09148n@pace.edu">Barak</a><br>
+<a href="mailto:al69083@pace.edu">Alvin</a><br>
+<a href="mailto:rz76275n@pace.edu">Rich</a></td></tr></table>
 
 ### Synopsis
 ### Idea Proposal
