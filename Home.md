@@ -13,6 +13,7 @@
 Our proposition can be found <a href="https://github.com/paceuniversity/cs3892015team3/wiki/Idea-Proposal">here</a>.
 ### Product Backlog
 ### Architecture & Design
+<img src="http://i57.tinypic.com/357f56t.jpg" border="0" alt=""></a><br>Looking for the <a href="http://oi59.tinypic.com/35a7m0l.jpg">full size</a>?
 ### Content
 ### Scrums
 ### Demo & Retrospectives
