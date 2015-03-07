@@ -8,6 +8,8 @@
 <a href="mailto:rz76275n@pace.edu">Rich</a></td></tr></table>
 
 ### Synopsis
+Are you a fan of Doodle Jump, Jetpack Joyride, Temple Run, or ROBOT UNICORN ATTACK? Of course you are!
+<br>With Math Surfer, you get a little bit of each game sprinkled on, so you're bound to be hooked while also having your nose "booked."
 ### Idea Proposal
 Our proposition can be found <a href="https://github.com/paceuniversity/cs3892015team3/wiki/Idea-Proposal">here</a>.
 ### Product Backlog
