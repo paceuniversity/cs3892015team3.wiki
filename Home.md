@@ -20,6 +20,7 @@ Our proposition can be found <a href="https://github.com/paceuniversity/cs389201
 ### Process Description
 ### Communications
 ### Calendar
+Counting down the <a href="https://www.google.com/calendar/embed?src=gh2dbfadcktkdbmvmgkpqj29nc%40group.calendar.google.com&ctz=America/New_York">days</a>.
 ### Tools
 - GitHub
 - Adobe Illustrator
