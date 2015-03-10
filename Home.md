@@ -12,6 +12,7 @@ Are you a fan of the popular Jetpack Joyride, Temple Run, or ROBOT UNICORN ATTAC
 ### Idea Proposal
 Our proposition can be found <a href="https://github.com/paceuniversity/cs3892015team3/wiki/Idea-Proposal">here</a>.
 ### Product Backlog
+<a href="https://docs.google.com/spreadsheets/d/1he2TXL2N1bZEXipKTVU-stJyN6xUXkbBWLL9eQWZKRk/edit#gid=0">TADA</a>!
 ### Architecture & Design
 <img src="http://i57.tinypic.com/357f56t.jpg" border="0" alt=""></a><br>Looking for the <a href="http://oi59.tinypic.com/35a7m0l.jpg">full size</a>?
 ### Content
@@ -20,6 +21,7 @@ Our proposition can be found <a href="https://github.com/paceuniversity/cs389201
 ### Testing
 ### Process Description
 ### Communications
+Want to keep up with our progress? No problem; you can do all the spying with just <a href="https://github.com/paceuniversity/cs3892015team3/wiki/Text-Message-Galore">one click</a>.
 ### Calendar
 Counting down the <a href="https://www.google.com/calendar/embed?src=gh2dbfadcktkdbmvmgkpqj29nc%40group.calendar.google.com&ctz=America/New_York">days</a>.
 ### Tools
