@@ -12,8 +12,7 @@ Are you a fan of the popular Jetpack Joyride, Temple Run, or ROBOT UNICORN ATTAC
 ### Idea Proposal
 Our proposition can be found <a href="https://github.com/paceuniversity/cs3892015team3/wiki/Idea-Proposal">here</a>.
 ### Product Backlog
-We used Google Sheets to organize our user stories.<br>
-<a href="https://docs.google.com/spreadsheets/d/1he2TXL2N1bZEXipKTVU-stJyN6xUXkbBWLL9eQWZKRk/edit#gid=0">TADA</a>!
+We used Google Sheets to organize our user stories. <a href="https://docs.google.com/spreadsheets/d/1he2TXL2N1bZEXipKTVU-stJyN6xUXkbBWLL9eQWZKRk/edit#gid=0">TADA</a>!
 ### Architecture & Design
 <img src="http://i57.tinypic.com/357f56t.jpg" border="0" alt=""></a><br>Looking for the <a href="http://oi59.tinypic.com/35a7m0l.jpg">full size</a>?
 ### Content
