@@ -14,8 +14,9 @@ Our proposition can be found <a href="https://github.com/paceuniversity/cs389201
 ### Product Backlog
 We used Google Sheets to organize our user stories. <a href="https://docs.google.com/spreadsheets/d/1he2TXL2N1bZEXipKTVU-stJyN6xUXkbBWLL9eQWZKRk/edit#gid=0">TADA</a>!
 ### Architecture & Design
-<img src="http://i57.tinypic.com/357f56t.jpg" border="0" alt=""></a><br>Looking for the <a href="http://oi59.tinypic.com/35a7m0l.jpg">full size</a>?
+<a href="https://hackpad.com/Game-Plan-G8g4yGErVoq">This</a> is our layout.
 ### Content
+<img src="http://i57.tinypic.com/357f56t.jpg" border="0" alt=""></a><br>Looking for the <a href="http://oi59.tinypic.com/35a7m0l.jpg">full size</a>?
 ### Scrums
 ### Demo & Retrospectives
 ### Testing
