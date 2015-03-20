@@ -1,7 +1,7 @@
 ## <i>Math Surfer
 <b>The Squad
 <table><tr><th>Image</th><th>Jobs</th><th>Email</th></tr>
-<tr><td><img src="http://i57.tinypic.com/16gkitf.jpg" border="0" alt=""></a></td><td>Dev<br>Dev<br>ScrumMaster<br>ProductOwner</td>
+<tr><td><img src="http://i57.tinypic.com/16gkitf.jpg" border="0" alt=""></a></td><td>Developer<br>Developer<br>ScrumMaster<br>ProductOwner</td>
 <td><a href="mailto:nh13015n@pace.edu">Nikko</a><br>
 <a href="mailto:bm09148n@pace.edu">Barak</a><br>
 <a href="mailto:al69083@pace.edu">Alvin</a><br>
