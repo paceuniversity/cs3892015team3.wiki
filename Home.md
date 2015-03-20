@@ -26,6 +26,7 @@ Want to keep up with our progress? No problem; you can do all the spying with ju
 Counting down the <a href="https://www.google.com/calendar/embed?src=gh2dbfadcktkdbmvmgkpqj29nc%40group.calendar.google.com&ctz=America/New_York">days</a>.
 ### Tools
 - GitHub
+- Hackpad
 - Google Sheets
 - Adobe Illustrator
 - Adobe PhotoShop
