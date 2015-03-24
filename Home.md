@@ -18,6 +18,7 @@ We used Google Sheets to organize our user stories. <a href="https://docs.google
 ### Content
 <img src="http://i57.tinypic.com/357f56t.jpg" border="0" alt=""></a><br>Looking for the <a href="http://oi59.tinypic.com/35a7m0l.jpg">full size</a>?
 ### Scrums
+<b>Sprint 1</b>
 ### Demo & Retrospectives
 ### Testing
 ### Process Description
