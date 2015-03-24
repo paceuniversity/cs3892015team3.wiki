@@ -13,8 +13,9 @@ Are you a fan of the popular Jetpack Joyride, Temple Run, or ROBOT UNICORN ATTAC
 Our proposition can be found <a href="https://github.com/paceuniversity/cs3892015team3/wiki/Idea-Proposal">here</a>.
 ### Product Backlog
 We used Google Sheets to organize our user stories. <a href="https://docs.google.com/spreadsheets/d/1he2TXL2N1bZEXipKTVU-stJyN6xUXkbBWLL9eQWZKRk/edit#gid=0">TADA</a>!
+<br><a href="https://hackpad.com/Game-Plan-G8g4yGErVoq">Some Brainstorming Documents</a>
 ### Architecture & Design
-<a href="https://hackpad.com/Game-Plan-G8g4yGErVoq">This</a> is our layout.
+<a href="https://dchtm6r471mui.cloudfront.net/hackpad.com_G8g4yGErVoq_p.198597_1427241236552_DesignChart.jpg"> Design Flow Chart</a>
 ### Content
 <img src="http://i57.tinypic.com/357f56t.jpg" border="0" alt=""></a><br>Looking for the <a href="http://oi59.tinypic.com/35a7m0l.jpg">full size</a>?
 ### Scrums
