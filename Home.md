@@ -15,6 +15,7 @@ Our proposition can be found <a href="https://github.com/paceuniversity/cs389201
 We're using <a href="https://github.com/paceuniversity/cs3892015team3/issues">issues</a> and <a href="https://docs.google.com/spreadsheets/d/1he2TXL2N1bZEXipKTVU-stJyN6xUXkbBWLL9eQWZKRk/edit#gid=0">Google Sheets</a> to organize our user stories.
 <br>-<a href="https://hackpad.com/Game-Plan-G8g4yGErVoq">Some Brainstorming Documents</a>
 <br>-<a href="https://docs.google.com/document/d/1IAENXKQoMsxSIHzXZ73IGM9_0ky0YHI7QatEnlv8iuc/edit?usp=sharing_eid">Team 4 Evaluation</a>
+### Architecture & Design
 ![](https://dchtm6r471mui.cloudfront.net/hackpad.com_G8g4yGErVoq_p.198597_1427241236552_DesignChart.jpg)
 <br>-<a href="https://dchtm6r471mui.cloudfront.net/hackpad.com_G8g4yGErVoq_p.198597_1427241236552_DesignChart.jpg">Full-size Flowchart</a>
 ### Content
