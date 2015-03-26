@@ -21,10 +21,10 @@ We're using <a href="https://github.com/paceuniversity/cs3892015team3/issues">is
 ### Content
 <img src="http://i57.tinypic.com/357f56t.jpg" border="0" alt=""></a><br>Looking for the <a href="http://oi59.tinypic.com/35a7m0l.jpg">full size</a>?
 <br><img src="http://i62.tinypic.com/2rm1bwy.jpg" border="0" alt=""></a>
-## Sprints
+### Sprints
 -<a href="https://docs.google.com/spreadsheets/d/1MQrueDigsDCwhIaZXFxQaBLKQ8Qn8su4Rd1N1vT989M/edit#gid=0">Sprint Uno</a>
 ### Scrums
-
+-<a href="https://hackpad.com/Daily-Scrums-JUaBz2VwHd4">Daily Scrums</a>
 ### Demo & Retrospectives
 ### Testing
 ### Process Description
