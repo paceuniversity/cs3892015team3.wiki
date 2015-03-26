@@ -24,7 +24,7 @@ We're using <a href="https://github.com/paceuniversity/cs3892015team3/issues">is
 ### Sprints
 -<a href="https://docs.google.com/spreadsheets/d/1MQrueDigsDCwhIaZXFxQaBLKQ8Qn8su4Rd1N1vT989M/edit#gid=0">Sprint Uno</a>
 ### Scrums
--<a href="https://hackpad.com/Daily-Scrums-JUaBz2VwHd4">Daily Scrums</a>
+-<a href="https://hackpad.com/Daily-Scrums-JUaBz2VwHd4">Meetings</a>
 ### Demo & Retrospectives
 ### Testing
 ### Process Description
