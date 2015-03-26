@@ -16,8 +16,7 @@ We're using <a href="https://github.com/paceuniversity/cs3892015team3/issues">is
 <br>-<a href="https://hackpad.com/Game-Plan-G8g4yGErVoq">Some Brainstorming Documents</a>
 <br>-<a href="https://docs.google.com/document/d/1IAENXKQoMsxSIHzXZ73IGM9_0ky0YHI7QatEnlv8iuc/edit?usp=sharing_eid">Team 4 Evaluation</a>
 ### Architecture & Design
-![](https://dchtm6r471mui.cloudfront.net/hackpad.com_G8g4yGErVoq_p.198597_1427241236552_DesignChart.jpg)
-<br>-<a href="https://dchtm6r471mui.cloudfront.net/hackpad.com_G8g4yGErVoq_p.198597_1427241236552_DesignChart.jpg">Full-size Flowchart</a>
+-<a href="https://dchtm6r471mui.cloudfront.net/hackpad.com_G8g4yGErVoq_p.198597_1427241236552_DesignChart.jpg">Flowchart</a>
 ### Content
 -<a href="https://camo.githubusercontent.com/b06ca90e4c0a7e7d91c066cc2777b0a6d9218127/687474703a2f2f6936322e74696e797069632e636f6d2f32726d316277792e6a7067">User Interface</a>
 <br>-<a href="http://oi59.tinypic.com/35a7m0l.jpg">Requirements Draft</a>
