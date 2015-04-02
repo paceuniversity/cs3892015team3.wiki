@@ -41,5 +41,5 @@ Counting down the <a href="https://www.google.com/calendar/embed?src=gh2dbfadckt
 - Google Docs
 - Google Sheets
 - Adobe Illustrator
-- Adobe PhotoShop
+- Adobe Photoshop
 - Unity Game Engine
