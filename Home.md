@@ -37,6 +37,7 @@ Counting down the <a href="https://www.google.com/calendar/embed?src=gh2dbfadckt
 ### Tools
 - GitHub
 - Hackpad
+- YouTube
 - Google Sheets
 - Adobe Illustrator
 - Adobe PhotoShop
