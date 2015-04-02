@@ -27,7 +27,7 @@ We're using <a href="https://github.com/paceuniversity/cs3892015team3/issues">is
 -<a href="https://hackpad.com/Daily-Scrums-JUaBz2VwHd4">Meetings</a>
 ### Demo & Retrospectives
 -<a href="https://www.youtube.com/watch?v=rQC582W-Xpw">Demo #1</a>
--<a href="https://hackpad.com/Restrospective-of-Sprint-1-fwK4csFcGHh>Retrospectives</a>
+<br>-<a href="https://hackpad.com/Restrospective-of-Sprint-1-fwK4csFcGHh">Retrospectives</a>
 ### Testing
 ### Process Description
 ### Communications
