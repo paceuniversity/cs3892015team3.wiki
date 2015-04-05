@@ -20,7 +20,7 @@ We're using <a href="https://github.com/paceuniversity/cs3892015team3/issues">is
 ### Content
 -<a href="https://github.com/paceuniversity/cs3892015team3/wiki/What-Our-Game-Looks-Like">User Interface</a>
 <br>-<a href="http://oi59.tinypic.com/35a7m0l.jpg">Requirements Draft</a>
-### Sprints
+### Sprints' Planning
 -<a href="https://docs.google.com/spreadsheets/d/1MQrueDigsDCwhIaZXFxQaBLKQ8Qn8su4Rd1N1vT989M/edit#gid=0">Sprint Uno</a>
 <br>-<a href="https://docs.google.com/spreadsheets/d/1xED1iad2vOj19r-JGiRYbx6txn_9_emI310F5ZTvBGw/edit#gid=1610448044">Sprint Dos</a>
 ### Scrums
