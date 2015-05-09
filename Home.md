@@ -13,40 +13,49 @@ Are you a fan of the popular Jetpack Joyride, Temple Run, or ROBOT UNICORN ATTAC
 Our proposition can be found <a href="https://github.com/paceuniversity/cs3892015team3/wiki/Idea-Proposal">here</a>.
 ### Product Backlog
 We're using <a href="https://github.com/paceuniversity/cs3892015team3/issues">issues</a> and <a href="https://docs.google.com/spreadsheets/d/1he2TXL2N1bZEXipKTVU-stJyN6xUXkbBWLL9eQWZKRk/edit#gid=0">Google Sheets</a> to organize our user stories.
-<br>-<a href="https://hackpad.com/Game-Plan-G8g4yGErVoq">Some Brainstorming Documents</a>
-<br>-<a href="https://docs.google.com/document/d/1IAENXKQoMsxSIHzXZ73IGM9_0ky0YHI7QatEnlv8iuc/edit?usp=sharing_eid">Team 4 Evaluation</a>
+- <a href="https://hackpad.com/Game-Plan-G8g4yGErVoq">Some Brainstorming Documents</a>
+- <a href="https://docs.google.com/document/d/1IAENXKQoMsxSIHzXZ73IGM9_0ky0YHI7QatEnlv8iuc/edit?usp=sharing_eid">Team 4 Evaluation</a>
+
 ### Architecture & Design
--<a href="http://oi59.tinypic.com/35a7m0l.jpg">Draft</a>
-<br>-<a href="https://dchtm6r471mui.cloudfront.net/hackpad.com_G8g4yGErVoq_p.198597_1427241236552_DesignChart.jpg">Flowchart</a>
+- <a href="http://oi59.tinypic.com/35a7m0l.jpg">Draft</a>
+- <a href="https://dchtm6r471mui.cloudfront.net/hackpad.com_G8g4yGErVoq_p.198597_1427241236552_DesignChart.jpg">Flowchart</a>
+
 ### Content
--<a href="https://github.com/paceuniversity/cs3892015team3/wiki/What-Our-Game-Looks-Like">User Interface</a>
+- <a href="https://github.com/paceuniversity/cs3892015team3/wiki/What-Our-Game-Looks-Like">User Interface</a>
+
 ### Sprints' Planning
 - <a href="https://docs.google.com/spreadsheets/d/1MQrueDigsDCwhIaZXFxQaBLKQ8Qn8su4Rd1N1vT989M/edit#gid=0">Sprint Uno</a>
 - <a href="https://docs.google.com/spreadsheets/d/1xED1iad2vOj19r-JGiRYbx6txn_9_emI310F5ZTvBGw/edit#gid=1610448044">Sprint Dos</a>
 - <a href="https://docs.google.com/spreadsheets/d/1NqFQqbHYPtAgF2j3EbakVOrbFKQ-xNXGGsaEFpeoRe4/edit#gid=1801074509">Sprint Tres</a> 
 
 ### Scrums
--<a href="https://hackpad.com/Daily-Scrums-JUaBz2VwHd4">Meetings</a>
+- <a href="https://hackpad.com/Daily-Scrums-JUaBz2VwHd4">Meetings</a>
+
 ### Demo & Retrospectives
--<a href="https://hackpad.com/Restrospective-of-Sprint-1-fwK4csFcGHh">Retrospectives & Burndown Charts</a>
-<br>-<a href="https://hackpad.com/Demos-GvhXKMVc4Uf">Demos</a>
+- <a href="https://hackpad.com/Restrospective-of-Sprint-1-fwK4csFcGHh">Retrospectives & Burndown Charts</a>
+- <a href="https://hackpad.com/Demos-GvhXKMVc4Uf">Demos</a>
+
 ### Testing
--Team 1 Tested our game and posted their findings on our<a href="https://github.com/paceuniversity/cs3892015team3/issues"> Issues Page</a>
-<br>-A majority of testing was done by us (Both black-box and white-box testing)
-<br>-We Listened to class opinions while demonstrating the game
-<br>-We Let friends play the game
-<br>-We took note of 'passer-by' opinions
-<br>-Nikko's sisters loved it
+- Team 1 Tested our game and posted their findings on our<a href="https://github.com/paceuniversity/cs3892015team3/issues"> Issues Page</a>
+- A majority of testing was done by us (Both black-box and white-box testing)
+- We Listened to class opinions while demonstrating the game
+- We Let friends play the game
+- We took note of 'passer-by' opinions
+- Nikko's sisters loved it
+
 ### Process Description
--<a href="https://hackpad.com/Process-Description-QBxJ8Sfzv1h"> Software Development Process Reflection</a>
+- <a href="https://hackpad.com/Process-Description-QBxJ8Sfzv1h"> Software Development Process Reflection</a>
+
 ### Communications
 To Keep in Touch, we used:
-<br>-<a href="http://hackpad.com">Hackpad</a>
-<br>-<a href="http://gmail.com">Email</a>
-<br>-<a href="https://github.com/paceuniversity/cs3892015team3/wiki/Text-Message-Galore">Text Messages</a>
-<br>-Face to Face Meetings in Class. 2 Substantial Meetings outside of class.
+- <a href="http://hackpad.com">Hackpad</a>
+- <a href="http://gmail.com">Email</a>
+- <a href="https://github.com/paceuniversity/cs3892015team3/wiki/Text-Message-Galore">Text Messages</a>
+- Face to Face Meetings in Class. 2 Substantial Meetings outside of class.
+
 ### Calendar
 Counting down the <a href="https://www.google.com/calendar/embed?src=gh2dbfadcktkdbmvmgkpqj29nc%40group.calendar.google.com&ctz=America/New_York">days</a>.
+
 ### Tools
 - <a href="http://unity3d.com/unity">Unity Game Engine</a>
 - <a href="http://www.adobe.com/photoshop">Adobe Photoshop</a>
