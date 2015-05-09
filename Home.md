@@ -26,7 +26,7 @@ We're using <a href="https://github.com/paceuniversity/cs3892015team3/issues">is
 - <a href="https://raw.githubusercontent.com/paceuniversity/cs3892015team3/master/Assets/VIsuals/SplashScreen.png">Splash Screen</a>
 - <a href="https://raw.githubusercontent.com/paceuniversity/cs3892015team3/master/Assets/VIsuals/Sprites/BG_DarkSpaceSprite.jpg"> Game's Space Background</a>
 - Characters
-* <a href="https://raw.githubusercontent.com/paceuniversity/cs3892015team3/master/Assets/VIsuals/Sprites/character_liger_standing_257.png">Liger</a>
+** <a href="https://raw.githubusercontent.com/paceuniversity/cs3892015team3/master/Assets/VIsuals/Sprites/character_liger_standing_257.png">Liger</a>
 
 ### Sprints' Planning
 - <a href="https://docs.google.com/spreadsheets/d/1MQrueDigsDCwhIaZXFxQaBLKQ8Qn8su4Rd1N1vT989M/edit#gid=0">Sprint Uno</a>
