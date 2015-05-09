@@ -25,6 +25,8 @@ We're using <a href="https://github.com/paceuniversity/cs3892015team3/issues">is
 - <a href="https://raw.githubusercontent.com/paceuniversity/cs3892015team3/master/Assets/VIsuals/GameIcon.png">Icon</a>
 - <a href="https://raw.githubusercontent.com/paceuniversity/cs3892015team3/master/Assets/VIsuals/SplashScreen.png">Splash Screen</a>
 - <a href="https://raw.githubusercontent.com/paceuniversity/cs3892015team3/master/Assets/VIsuals/Sprites/BG_DarkSpaceSprite.jpg"> Game's Space Background</a>
+- Characters
+* <a href="https://raw.githubusercontent.com/paceuniversity/cs3892015team3/master/Assets/VIsuals/Sprites/character_liger_standing_257.png">Liger</a>
 
 ### Sprints' Planning
 - <a href="https://docs.google.com/spreadsheets/d/1MQrueDigsDCwhIaZXFxQaBLKQ8Qn8su4Rd1N1vT989M/edit#gid=0">Sprint Uno</a>
@@ -71,5 +73,4 @@ Counting down the <a href="https://www.google.com/calendar/embed?src=gh2dbfadckt
 - <a href="http://google.com/sheets">Google Sheets</a>
 - <a href="https://prezi.com/uiciw-qwqm9-/edit/?auth_key=xl9f91d&follow=4q2_cigl0d6o#26_238900">Prezi</a>
 - <a href="http://www.publicdomainpictures.net/pictures/20000/nahled/pencil-and-paper.jpg">Pencil & Paper</a>
-
 
