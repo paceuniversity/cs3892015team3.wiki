@@ -30,13 +30,12 @@ We're using <a href="https://github.com/paceuniversity/cs3892015team3/issues">is
 -<a href="https://hackpad.com/Demos-GvhXKMVc4Uf">Demos</a>
 <br>-<a href="https://hackpad.com/Restrospective-of-Sprint-1-fwK4csFcGHh">Reflections</a>
 ### Testing
-- Team 1 Tested our game and posted their findings on our <a href="https://github.com/paceuniversity/cs3892015team3/issues">Issues Page</a>
+<br>- Team 1 Tested our game and posted their findings on our<a href="https://github.com/paceuniversity/cs3892015team3/issues">Issues Page</a>
 - A majority of testing was done by us (Both black-box and white-box testing)
 - We Listened to class opinions while demonstrating the game
 - We Let friends play the game
 - We took note of 'passer-by' opinions
-- Nikko's sisters loved it
-<br>
+<br>- Nikko's sisters loved it
 ### Process Description
 -<a href="https://hackpad.com/Process-Description-QBxJ8Sfzv1h"> Software Development Process Reflection</a>
 ### Communications
