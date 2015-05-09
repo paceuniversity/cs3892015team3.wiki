@@ -31,12 +31,12 @@ We're using <a href="https://github.com/paceuniversity/cs3892015team3/issues">is
 <br>-<a href="https://hackpad.com/Restrospective-of-Sprint-1-fwK4csFcGHh">Reflections</a>
 ### Testing
 ### Process Description
--<a href="https://hackpad.com/Process-Description-QBxJ8Sfzv1h">Software Development Process Reflection</a>
+-<a href="https://hackpad.com/Process-Description-QBxJ8Sfzv1h"> Software Development Process Reflection</a>
 ### Communications
 To Keep in Touch, we used:
 - Hackpad
 - Email
-- <a href="https://github.com/paceuniversity/cs3892015team3/wiki/Text-Message-Galore">Text Messages</a>
+-<a href="https://github.com/paceuniversity/cs3892015team3/wiki/Text-Message-Galore"> Text Messages</a>
 - Face to Face Meetings in Class. 2 Substantial Meetings outside of class.
 ### Calendar
 Counting down the <a href="https://www.google.com/calendar/embed?src=gh2dbfadcktkdbmvmgkpqj29nc%40group.calendar.google.com&ctz=America/New_York">days</a>.
