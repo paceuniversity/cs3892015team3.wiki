@@ -53,7 +53,7 @@ Counting down the <a href="https://www.google.com/calendar/embed?src=gh2dbfadckt
 - <a href="http://youtube.com">YouTube</a>
 - <a href="http://google.com/docs">Google Docs</a>
 - <a href="http://google.com/sheets">Google Sheets</a>
-- <a href-"http://prezi.com">Prezi</a>
+- <a href="http://prezi.com">Prezi</a>
 - Pencil & Paper
 
 
