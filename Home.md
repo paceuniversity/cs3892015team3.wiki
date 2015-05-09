@@ -48,12 +48,12 @@ To Keep in Touch, we used:
 Counting down the <a href="https://www.google.com/calendar/embed?src=gh2dbfadcktkdbmvmgkpqj29nc%40group.calendar.google.com&ctz=America/New_York">days</a>.
 ### Tools
 - <a href="http://unity3d.com/unity">Unity Game Engine</a>
-- Adobe Photoshop
-- Adobe Illustrator
-- GitHub
-- YouTube
-- Google Docs
-- Google Sheets
+- <a href="http://www.adobe.com/photoshop">Adobe Photoshop</a>
+- <a href="https://github.com">GitHub</a>
+- <a href="http://youtube.com">YouTube</a>
+- <a href="http://google.com/docs">Google Docs</a>
+- <a href="http://google.com/sheets">Google Sheets</a>
+- <a href-"http://prezi.com">Prezi</a>
 - Pencil & Paper
 
 
