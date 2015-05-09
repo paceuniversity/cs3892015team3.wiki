@@ -30,7 +30,7 @@ We're using <a href="https://github.com/paceuniversity/cs3892015team3/issues">is
 -<a href="https://hackpad.com/Demos-GvhXKMVc4Uf">Demos</a>
 <br>-<a href="https://hackpad.com/Restrospective-of-Sprint-1-fwK4csFcGHh">Reflections</a>
 ### Testing
-<br>-Team 1 Tested our game and posted their findings on our<a href="https://github.com/paceuniversity/cs3892015team3/issues">Issues Page</a>
+-Team 1 Tested our game and posted their findings on our<a href="https://github.com/paceuniversity/cs3892015team3/issues">Issues Page</a>
 <br>-A majority of testing was done by us (Both black-box and white-box testing)
 <br>-We Listened to class opinions while demonstrating the game
 <br>-We Let friends play the game
