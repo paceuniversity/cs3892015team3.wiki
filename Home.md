@@ -36,6 +36,7 @@ We're using <a href="https://github.com/paceuniversity/cs3892015team3/issues">is
 - We Let friends play the game
 - We took note of 'passer-by' opinions
 - Nikko's sisters loved it
+<br>
 ### Process Description
 -<a href="https://hackpad.com/Process-Description-QBxJ8Sfzv1h"> Software Development Process Reflection</a>
 ### Communications
