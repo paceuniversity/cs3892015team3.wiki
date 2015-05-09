@@ -28,7 +28,6 @@ We're using <a href="https://github.com/paceuniversity/cs3892015team3/issues">is
 
 Characters
 * <a href="https://raw.githubusercontent.com/paceuniversity/cs3892015team3/master/Assets/VIsuals/Sprites/character_liger_standing_257.png">Hipster Liger</a>
-* <a href="">Ninja Leopard</a>
 * <a href="https://raw.githubusercontent.com/paceuniversity/cs3892015team3/master/Assets/VIsuals/Sprites/character_unicorn_256.png">Disco Unicorn</a>
 
 
