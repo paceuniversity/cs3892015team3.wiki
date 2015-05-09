@@ -23,7 +23,7 @@ We're using <a href="https://github.com/paceuniversity/cs3892015team3/issues">is
 ### Content
 - <a href="https://github.com/paceuniversity/cs3892015team3/wiki/What-Our-Game-Looks-Like">User Interface</a>
 - <a href="https://github.com/paceuniversity/cs3892015team3/blob/master/Artwork/GameIcon2.png">Icon</a>
-
+- <a href="https://github.com/paceuniversity/cs3892015team3/blob/master/Assets/VIsuals/SplashScreen.png">Splash Screen</a>
 
 ### Sprints' Planning
 - <a href="https://docs.google.com/spreadsheets/d/1MQrueDigsDCwhIaZXFxQaBLKQ8Qn8su4Rd1N1vT989M/edit#gid=0">Sprint Uno</a>
