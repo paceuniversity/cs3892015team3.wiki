@@ -51,7 +51,7 @@ To Keep in Touch, we used:
 - <a href="http://hackpad.com">Hackpad</a>
 - <a href="http://gmail.com">Email</a>
 - <a href="https://github.com/paceuniversity/cs3892015team3/wiki/Text-Message-Galore">Text Messages</a>
-- Face to Face Meetings in Class. 2 Substantial Meetings outside of class.
+- Face-to-Face Meetings in Class + two Substantial Meetings outside of class
 
 ### Calendar
 Counting down the <a href="https://www.google.com/calendar/embed?src=gh2dbfadcktkdbmvmgkpqj29nc%40group.calendar.google.com&ctz=America/New_York">days</a>.
