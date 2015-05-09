@@ -16,6 +16,9 @@ We're using <a href="https://github.com/paceuniversity/cs3892015team3/issues">is
 - <a href="https://hackpad.com/Game-Plan-G8g4yGErVoq">Some Brainstorming Documents</a>
 - <a href="https://docs.google.com/document/d/1IAENXKQoMsxSIHzXZ73IGM9_0ky0YHI7QatEnlv8iuc/edit?usp=sharing_eid">Team 4 Evaluation</a>
 
+### Presentation
+You want to be <a href="https://prezi.com/uiciw-qwqm9-/edit/?auth_key=xl9f91d&follow=4q2_cigl0d6o#26_238900">amazed</a>, don't you?
+
 ### Architecture & Design
 - <a href="http://oi59.tinypic.com/35a7m0l.jpg">Draft</a>
 - <a href="https://dchtm6r471mui.cloudfront.net/hackpad.com_G8g4yGErVoq_p.198597_1427241236552_DesignChart.jpg">Flowchart</a>
@@ -42,9 +45,6 @@ Characters
 ### Demo & Retrospectives
 - <a href="https://hackpad.com/Restrospective-of-Sprint-1-fwK4csFcGHh">Retrospectives & Burndown Charts</a>
 - <a href="https://hackpad.com/Demos-GvhXKMVc4Uf">Demos</a>
-
-### Presentation
-You want to be <a href="https://prezi.com/uiciw-qwqm9-/edit/?auth_key=xl9f91d&follow=4q2_cigl0d6o#26_238900">amazed</a>, don't you?
 
 ### Testing
 - Team 1 Tested our game and posted their findings on our<a href="https://github.com/paceuniversity/cs3892015team3/issues"> Issues Page</a>
@@ -74,6 +74,6 @@ Counting down the <a href="https://www.google.com/calendar/embed?src=gh2dbfadckt
 - <a href="http://youtube.com">YouTube</a>
 - <a href="http://google.com/docs">Google Docs</a>
 - <a href="http://google.com/sheets">Google Sheets</a>
-- <a href="https://prezi.com/uiciw-qwqm9-/edit/?auth_key=xl9f91d&follow=4q2_cigl0d6o#26_238900">Prezi</a>
+- <a href="https://prezi.com">Prezi</a>
 - <a href="http://www.publicdomainpictures.net/pictures/20000/nahled/pencil-and-paper.jpg">Pencil & Paper</a>
 
