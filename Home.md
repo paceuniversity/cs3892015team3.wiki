@@ -36,7 +36,7 @@ We're using <a href="https://github.com/paceuniversity/cs3892015team3/issues">is
 - <a href="https://hackpad.com/Demos-GvhXKMVc4Uf">Demos</a>
 
 ### Presentation
-You want to be <a href-"https://prezi.com/uiciw-qwqm9-/edit/?auth_key=xl9f91d&follow=4q2_cigl0d6o#26_238900">amazed</a>, don't you?
+You want to be <a href="https://prezi.com/uiciw-qwqm9-/edit/?auth_key=xl9f91d&follow=4q2_cigl0d6o#26_238900">amazed</a>, don't you?
 
 ### Testing
 - Team 1 Tested our game and posted their findings on our<a href="https://github.com/paceuniversity/cs3892015team3/issues"> Issues Page</a>
