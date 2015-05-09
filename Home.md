@@ -31,7 +31,7 @@ We're using <a href="https://github.com/paceuniversity/cs3892015team3/issues">is
 <br>-<a href="https://hackpad.com/Restrospective-of-Sprint-1-fwK4csFcGHh">Reflections</a>
 ### Testing
 ### Process Description
-- <a href="https://hackpad.com/Process-Description-QBxJ8Sfzv1h">Software Development Process Reflection</a>
+-<a href="https://hackpad.com/Process-Description-QBxJ8Sfzv1h">Software Development Process Reflection</a>
 ### Communications
 To Keep in Touch, we used:
 - Hackpad
